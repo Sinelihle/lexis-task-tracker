@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexisNexis.Task.Tracker.Application", "LexisNexis.Task.Tracker.Api\LexisNexis.Task.Tracker.Application.csproj", "{F82F21E6-1A45-4B20-98C1-4C0CDBEF0C7A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexisNexis.TaskTracker.Infrastructure", "LexisNexis.TaskTracker.Infrastructure\LexisNexis.TaskTracker.Infrastructure.csproj", "{57E9B791-FA04-4E1D-8262-CCC21E180E19}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexisNexis.Tasks.Tracker.Api", "LexisNexis.Tasks.Tracker.Api\LexisNexis.Tasks.Tracker.Api.csproj", "{B59B62D5-9409-479C-8A18-FC5F13400D58}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F82F21E6-1A45-4B20-98C1-4C0CDBEF0C7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F82F21E6-1A45-4B20-98C1-4C0CDBEF0C7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F82F21E6-1A45-4B20-98C1-4C0CDBEF0C7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F82F21E6-1A45-4B20-98C1-4C0CDBEF0C7A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57E9B791-FA04-4E1D-8262-CCC21E180E19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57E9B791-FA04-4E1D-8262-CCC21E180E19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57E9B791-FA04-4E1D-8262-CCC21E180E19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57E9B791-FA04-4E1D-8262-CCC21E180E19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B59B62D5-9409-479C-8A18-FC5F13400D58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B59B62D5-9409-479C-8A18-FC5F13400D58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B59B62D5-9409-479C-8A18-FC5F13400D58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B59B62D5-9409-479C-8A18-FC5F13400D58}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03BC8586-8D98-43AC-8112-E6680CC84B69}
+	EndGlobalSection
+EndGlobal
